@@ -1,354 +1,131 @@
 # Certification & Skills Roadmap
 
-> **Career target:** ML Engineer / Data Scientist / Data Analyst  
-> **Background:** MSc Statistics  
-> **Primary languages:** Python, SQL  
-> **Last reviewed:** 2026-10-27  
->
-> **Important:** GitHub Student Developer Pack benefits and exam-voucher terms can change. Verify the current offer, eligibility, expiry date, and exam coverage on the official provider page before relying on a certification being free.
+**Target:** ML Engineer / Data Scientist  · **Background:** MSc Statistics · **Languages:** Python, SQL
+**Last reviewed:** 2026-10-27
 
-## Overall Progress
+> Offers and voucher terms change. Re-check the official page before booking any exam or relying on "free".
 
-- Certifications earned: `0`
-- Certifications in progress: `0`
-- Exams booked: `0`
-- Projects published: `0`
+## Dashboard
 
-## Priority Roadmap
+| # | Program | Phase | Status | Cost | Evidence |
+|---|---|---|---|---|---|
+| 1 | WorldQuant University (WQU) Data Science Lab | Now | In progress | Free | — |
+| 2 | GCI World 2026 (University of Tokyo) | Now | In progress | Free | — |
+| 3 | Linux Essentials (Cisco NetAcad, NDG) | Now | In progress | Free course; LPI exam is separate | — |
+| 4 | Google DeepMind AI Research Foundations | Now | In progress | Free | — |
+| 5 | GitHub Foundations (GH-900) | Next: exams | Not started | $0 if voucher works (exam is $99) | — |
+| 6 | MongoDB Associate Developer (Python) | Next: exams | Not started | $0 if student voucher works | — |
+| 7 | DataCamp Associate Data Scientist | Next: exams | Not started | Not confirmed | — |
+| 8 | GitHub Copilot (GH-300), MongoDB Data Modeler, Azure AI | Later | Optional | Verify | — |
 
-### 1. GitHub Foundations (GH-900)
-
-- [ ] Confirm GitHub Student Developer Pack eligibility.
-- [ ] Open the official DataCamp GitHub Foundations learning path.
-- [ ] Check whether the student voucher is currently available.
-- [ ] Confirm the voucher covers the full exam fee.
-- [ ] Complete the learning path.
-- [ ] Practise repositories, commits, branches, pull requests, issues, and collaboration workflows.
-- [ ] Take practice assessments.
-- [ ] Schedule the exam before the voucher expires.
-- [ ] Pass the exam.
-- [ ] Add the credential to LinkedIn and GitHub.
-- [ ] Publish or polish a repository demonstrating good Git practices.
-
-**Official links**
-- [GitHub Student Developer Pack](https://education.github.com/pack/)
-- [DataCamp GitHub Foundations track](https://www.datacamp.com/tracks/github-foundations)
-- [GitHub Certifications](https://learn.github.com/certifications)
-
-**Evidence to save**
-- Credential URL:
-- Date earned:
-- Voucher expiry:
-- Repository demonstrating competency:
+**Earned:** 0 · **Exams booked:** 0 · **Projects published:** 0
 
 ---
 
-### 2. MongoDB Associate Developer — Python
+## Phase 1: In progress
 
-- [ ] Check the current student offer at MongoDB for Students.
-- [ ] Verify whether the offer is a 100% exam voucher or a discount.
-- [ ] Confirm the exact Python Developer exam and learning-path requirements.
-- [ ] Complete the official learning path.
-- [ ] Practise document structure, collections, CRUD operations, query filters, projections, sorting, and indexes.
-- [ ] Practise aggregation pipelines.
-- [ ] Review schema design and data modeling.
-- [ ] Build a small Python application using MongoDB.
-- [ ] Add tests, setup instructions, and example queries to the repository.
-- [ ] Take practice assessments.
-- [ ] Confirm voucher terms and book the exam.
-- [ ] Pass the exam.
-- [ ] Add the credential to LinkedIn and GitHub.
+### 1. WQU Data Science Lab
+Free, online, from WorldQuant University. The older Applied Data Science Lab (8 two-week projects, about 16 weeks, 10-15 h/week) has been relaunched as "Data Science Lab". Completers get a digital certificate and a verified, shareable credential (Credly).
 
-**Official links**
-- [MongoDB for Students](https://www.mongodb.com/students)
-- [MongoDB University certification](https://learn.mongodb.com/certification)
+- [ ] Confirm which version you are enrolled in (old Applied vs new Data Science Lab).
+- [ ] Finish every project and save notebooks to GitHub.
+- [ ] Publish one polished project write-up.
+- [ ] Claim the certificate and Credly badge; add to LinkedIn.
 
-**Evidence to save**
-- Credential URL:
-- Date earned:
-- Voucher expiry:
-- Project repository:
-- Deployment/demo URL:
+Links: [WQU lab page](https://wqu.edu/adsl) · [Relaunch FAQ](https://help.wqu.edu/en/articles/15216444-data-science-lab-program-launch)
+Evidence: credential URL ___ · date ___ · repo ___
 
----
+### 2. GCI World 2026
+Free online AI and data science course from the Matsuo-Iwasawa Lab, University of Tokyo (14 sessions: Python, NumPy/Pandas, cleaning, EDA, feature engineering, SQL, marketing applications, ML, final business project). Top students may be invited on a study tour to Japan.
 
-### 3. DataCamp Associate Data Scientist
+- [ ] Note your intake (April or September 2026) and the deadlines.
+- [ ] Finish the weekly sessions and competitions.
+- [ ] Complete the final business project.
+- [ ] Save results and certificate; publish a summary if event rules allow.
 
-**Status:** Investigate eligibility and total certification cost before committing.
+Links: [Matsuo Lab](https://weblab.t.u-tokyo.ac.jp/en/) · [GCI World 2026 April](https://weblab.t.u-tokyo.ac.jp/en/news/gci-world-2026-april/)
+Evidence: intake ___ · certificate URL ___ · project URL ___
 
-- [ ] Check current GitHub Pack / DataCamp benefits.
-- [ ] Verify whether the certification assessment itself is included or costs extra.
-- [ ] Confirm the current exam format and syllabus.
-- [ ] Review exploratory data analysis.
-- [ ] Review data cleaning and feature preparation.
-- [ ] Practise statistical testing and interpretation.
-- [ ] Review model training, validation, and evaluation.
-- [ ] Complete timed practice assessments.
-- [ ] Take the certification assessment if the cost is acceptable.
-- [ ] Publish a reproducible data science project.
-- [ ] Add the credential to LinkedIn and GitHub if earned.
+### 3. Linux Essentials (Cisco NetAcad / Skills for All)
+Free NDG Linux Essentials course, about 70 hours, 18 chapters, with a Linux VM for labs. It aligns with the LPI Linux Essentials exam (010-160), but that exam is paid and separate (about $120 per a third-party source; unconfirmed).
 
-**Official links**
-- [GitHub Student Developer Pack](https://education.github.com/pack/)
-- [DataCamp certifications](https://www.datacamp.com/certification)
+- [ ] Finish all chapters, labs and knowledge checks.
+- [ ] Save the Cisco certificate/badge.
+- [ ] Publish a small repo of Linux notes or shell exercises.
+- [ ] Decide later whether the LPI exam is worth paying for.
 
-**Evidence to save**
-- Credential URL:
-- Date earned:
-- Cost:
-- Project repository:
+Links: [Cisco Networking Academy](https://www.netacad.com/) · [Skills for All](https://skillsforall.com/)
+Evidence: certificate URL ___ · date ___ · repo ___
+
+### 4. Google DeepMind AI Research Foundations
+The official name is **AI Research Foundations** (not "AI Foundations"). Free on Google Skills, about 56-60 hours, building and fine-tuning small language models from scratch. Aimed at learners who are already comfortable with Python. Completers can earn Google Cloud skill badges and certificates. Some later courses were announced as "coming" in 2026, so check which are live.
+
+- [ ] Confirm which courses are available now.
+- [ ] Complete courses and any capstone.
+- [ ] Save badges/certificates.
+- [ ] Publish a small language-model project with limitations noted.
+
+Links: [Google Skills collection](https://www.skills.google/collections/deepmind)
+Evidence: exact title ___ · badge URL ___ · repo ___
 
 ---
 
-## Optional Certifications / Credentials
+## Phase 2: Certification exams (after Phase 1)
 
-### 4. GitHub Copilot (GH-300)
+### 5. GitHub Foundations (GH-900)
+Exam fee is $99. DataCamp's support page says students with an active GitHub Student Developer Pack get a 100% voucher after completing the GitHub Foundations track, but other DataCamp pages mention 50% or 75%, so confirm yours. Requirements: active Pack, the free 3-month DataCamp benefit activated, full track completed. The voucher can take up to 15 working days to arrive and has its own expiry. Valid for 3 years.
 
-> The DataCamp student voucher may be usable for **GitHub Foundations OR GitHub Copilot**. Confirm the current offer; do not assume one voucher pays for both exams.
+- [ ] Confirm Student Pack is active.
+- [ ] Activate the DataCamp benefit only when ready to study (one-time, 3 months, not transferable).
+- [ ] Complete the track, then watch for the voucher email.
+- [ ] Check voucher % and expiry, then book and pass.
+- [ ] Add credential to LinkedIn/GitHub; polish one repo showing good Git practice.
 
-- [ ] Review the official syllabus.
-- [ ] Compare its career value with GitHub Foundations.
-- [ ] Verify exam voucher eligibility and expiry.
-- [ ] Practise AI-assisted development and responsible-use concepts.
-- [ ] Book and pass the exam only if it fits the available voucher and career plan.
+Links: [Student Pack](https://education.github.com/pack/) · [DataCamp voucher terms](https://support.datacamp.com/hc/en-us/articles/41749666959767-GitHub-Foundations-Certification-Voucher-through-DataCamp) · [GitHub certifications](https://learn.github.com/certifications)
+Evidence: credential URL ___ · voucher % ___ · voucher expiry ___
 
-Links:
-- [GitHub Certifications](https://learn.github.com/certifications)
-- [GitHub Student Developer Pack](https://education.github.com/pack/)
+### 6. MongoDB Associate Developer (Python)
+Students with the Pack can get a 100% voucher after completing a MongoDB University learning path. Sign in at mongodb.com/students with GitHub first. The default for everyone else is 50%, and some students initially see only 50%; MongoDB support can fix this. One voucher per learning path.
 
-### 5. MongoDB Associate Data Modeler
+- [ ] Sign in via MongoDB for Students with GitHub.
+- [ ] Complete the Developer learning path (choose Python).
+- [ ] Confirm the voucher % and expiry in the email.
+- [ ] Build a small Python + MongoDB app (CRUD, filters, aggregation, indexes, tests, no secrets committed).
+- [ ] Book and pass; add credential.
 
-- [ ] Check the current student offer and exam price.
-- [ ] Confirm learning-path requirements.
-- [ ] Study document schema design, relationships, and data-modeling trade-offs.
-- [ ] Model a dataset for an analytical application.
-- [ ] Decide whether the credential adds enough value beyond Associate Developer.
-- [ ] Complete the learning path and exam if worthwhile.
+Links: [MongoDB for Students](https://www.mongodb.com/students) · [Certification](https://learn.mongodb.com/certification)
+Evidence: credential URL ___ · voucher % ___ · repo ___
 
-Link:
-- [MongoDB University certification](https://learn.mongodb.com/certification)
+### 7. DataCamp Associate Data Scientist
+Python or R option, valid for 2 years, requires a DataCamp subscription. Exam price and whether the Student Pack covers it are not confirmed.
 
-### 6. Microsoft Azure AI Fundamentals / Microsoft Applied Skills
+- [ ] Check the exam price and student coverage on the official page before committing.
+- [ ] Study EDA, cleaning, statistical testing, modelling and evaluation.
+- [ ] Take it only if the cost is acceptable; publish a reproducible project.
 
-- [ ] Check current Microsoft Learn student benefits.
-- [ ] Verify whether an exam voucher or free assessment is actually available.
-- [ ] Review the exact credential's current status, syllabus, and prerequisites.
-- [ ] Complete the learning material.
-- [ ] Attempt the exam or hands-on assessment only after confirming the cost.
-
-Links:
-- [Microsoft Learn student credentials](https://learn.microsoft.com/en-us/training/student-hub/credentials/)
-- [Microsoft Learn](https://learn.microsoft.com/en-us/training/)
+Links: [DataCamp certification](https://www.datacamp.com/certification/data-scientist)
+Evidence: cost ___ · credential URL ___ · repo ___
 
 ---
 
-## Project Evidence Checklist
+## Phase 3: Optional (only if it adds something new)
 
-Use projects to demonstrate competency instead of relying on certificates alone.
-
-### Git / Software Engineering
-- [ ] Clear README and setup instructions
-- [ ] Meaningful commit history
-- [ ] Branches, issues, or pull requests where appropriate
-- [ ] Tests and dependency management
-
-### Statistics / Data Science
-- [ ] Clear research question
-- [ ] Data source and data dictionary
-- [ ] Data cleaning and exploratory analysis
-- [ ] Appropriate statistical methods and assumptions
-- [ ] Baseline model and validation strategy
-- [ ] Suitable metrics and error analysis
-- [ ] Reproducible results and limitations
-
-### MongoDB / Python
-- [ ] Python application connects to MongoDB
-- [ ] CRUD operations work
-- [ ] Filters, projections, and sorting demonstrated
-- [ ] Aggregation pipeline demonstrated
-- [ ] Indexing or query-performance decisions explained
-- [ ] Tests and sample data included
-- [ ] No passwords, API keys, or secrets committed
-
-### Deployment / Communication
-- [ ] Working demo or API where appropriate
-- [ ] Screenshots or short demo
-- [ ] Architecture diagram
-- [ ] Results and limitations explained
-- [ ] Resume bullet describing the outcome
+- **GitHub Copilot (GH-300):** confirm syllabus and whether a voucher covers it (one DataCamp voucher may only cover one GitHub exam).
+- **MongoDB Associate Data Modeler:** its learning path also qualifies for a student voucher; skip if Developer already covers your needs.
+- **Azure AI Fundamentals / Applied Skills:** check Microsoft Learn student benefits for a real voucher before studying.
 
 ---
 
-## Credential Log
+## Project evidence
 
-| Credential | Provider | Status | Cost paid | Date earned | Credential URL |
-|---|---|---|---:|---|---|
-| GitHub Foundations | GitHub / DataCamp | Not started | — | — | — |
-| MongoDB Associate Developer — Python | MongoDB | Not started | — | — | — |
-| DataCamp Associate Data Scientist | DataCamp | Verify cost | — | — | — |
-| GitHub Copilot | GitHub / DataCamp | Optional | — | — | — |
-| MongoDB Associate Data Modeler | MongoDB | Optional | — | — | — |
-| Azure AI / Applied Skills | Microsoft | Verify benefit | — | — | — |
+- **Software/Git:** README, setup steps, meaningful commits, tests, no secrets.
+- **Data science:** clear question, data source, cleaning/EDA, baseline, validation, metrics, error analysis, limitations, reproducible.
+- **MongoDB/Python:** CRUD, filters, aggregation, index decisions, sample data, tests.
+- **Communication:** demo or screenshots, architecture diagram, one resume bullet per project.
 
-## Voucher Log
+## Rules
 
-| Provider / offer | Eligibility confirmed? | Full exam covered? | Expiry date | Notes |
-|---|---|---|---|---|
-| GitHub Pack → DataCamp | [ ] | [ ] | — | Confirm whether voucher is for Foundations or Copilot |
-| GitHub Pack → MongoDB | [ ] | [ ] | — | Confirm whether free exam or discount applies |
-| Other offers | [ ] | [ ] | — | Verify directly with provider |
-
-
-
----
-
-## Additional Programs & Credentials to Track
-
-> These were added from your list. For programs whose exact provider page or credential type is unclear, verify the official page before treating them as formal certifications. Some may provide course-completion certificates, badges, or competition participation rather than an industry certification.
-
-### 7. WQT Data Science Lab
-
-**Credential type:** Verify — course, lab program, or certificate  
-**Status:** Not started
-
-- [ ] Find and bookmark the official WQT Data Science Lab page.
-- [ ] Confirm eligibility, syllabus, duration, and whether the program is free.
-- [ ] Confirm what is awarded: certificate, badge, project assessment, or participation proof.
-- [ ] Complete the required lessons or lab activities.
-- [ ] Save assignments, notebooks, and project work.
-- [ ] Publish a polished project or notebook that demonstrates the skills learned.
-- [ ] Save the credential URL or certificate file.
-
-**Competency evidence to collect**
-- [ ] Data cleaning and exploratory analysis
-- [ ] Statistical reasoning and interpretation
-- [ ] Python / SQL / visualization skills, where included in the syllabus
-- [ ] A documented project with reproducible results
-
-**Official link:**  
-- Provider URL: add after verification
-
-**Evidence to save**
-- Credential / certificate URL:
-- Date completed:
-- Project repository:
-- Notes:
-
----
-
-### 8. Google DeepMind AI Foundations
-
-**Credential type:** Verify exact program name and credential issuer  
-**Status:** Not started
-
-- [ ] Locate the official Google DeepMind program page and confirm the exact title.
-- [ ] Verify whether it is a course, learning program, challenge, or formal certification.
-- [ ] Confirm eligibility, fees, dates, and assessment requirements.
-- [ ] Complete the learning material.
-- [ ] Record the AI concepts and tools covered.
-- [ ] Complete any hands-on assessment or capstone.
-- [ ] Save the certificate or badge, if one is issued.
-- [ ] Create a small project that demonstrates responsible, practical AI use.
-
-**Competency evidence to collect**
-- [ ] Explain core AI / ML concepts accurately
-- [ ] Demonstrate a practical AI workflow
-- [ ] Evaluate limitations, errors, and responsible-use concerns
-- [ ] Document a project and its results
-
-**Official link:**  
-- Provider URL: add after verifying the exact program
-
-**Evidence to save**
-- Exact program title:
-- Credential / certificate URL:
-- Date completed:
-- Project repository:
-- Notes:
-
----
-
-### 9. GCI World 2026 — Data Science and AI
-
-**Credential type:** Verify — event, challenge, training program, or certification  
-**Status:** Not started
-
-- [ ] Find the official GCI World 2026 Data Science and AI page.
-- [ ] Confirm organizer, eligibility, schedule, fees, and deliverables.
-- [ ] Confirm whether completion grants a certificate, badge, competition result, or participation record.
-- [ ] Register if the program is relevant and the terms are acceptable.
-- [ ] Complete the required modules, challenge, or project.
-- [ ] Save submissions, results, feedback, and certificate evidence.
-- [ ] Publish a portfolio-safe summary of the work, respecting event rules.
-
-**Competency evidence to collect**
-- [ ] Data science or AI task completed
-- [ ] Methodology and tools documented
-- [ ] Results evaluated with appropriate metrics
-- [ ] Limitations and lessons learned explained
-- [ ] Project or submission linked where permitted
-
-**Official link:**  
-- Provider URL: add after verification
-
-**Evidence to save**
-- Exact organizer / program title:
-- Credential / certificate URL:
-- Date completed:
-- Project / submission URL:
-- Notes:
-
----
-
-### 10. Linux Essentials — Cisco Networking Academy
-
-**Credential type:** Verify the current Cisco Networking Academy course and award  
-**Status:** Not started
-
-- [ ] Open the official Cisco Networking Academy / Skills for All catalog.
-- [ ] Find the current Linux Essentials course and confirm its exact title.
-- [ ] Check whether it is free and what completion credential is awarded.
-- [ ] Complete the course and knowledge checks.
-- [ ] Practise navigating the Linux filesystem and managing files.
-- [ ] Practise shell commands, permissions, users, processes, and basic system concepts included in the syllabus.
-- [ ] Save the course certificate or badge.
-- [ ] Publish a small Linux notes repository or shell-practice log.
-
-**Competency evidence to collect**
-- [ ] Filesystem navigation and file operations
-- [ ] Basic shell commands and command pipelines
-- [ ] File permissions and ownership
-- [ ] Processes and system utilities
-- [ ] A reproducible terminal-based task or practical lab
-
-**Official links**
-- [Cisco Networking Academy](https://www.netacad.com/)
-- [Cisco Skills for All](https://skillsforall.com/)
-
-**Evidence to save**
-- Exact course title:
-- Credential / certificate URL:
-- Date completed:
-- Practice repository:
-- Notes:
-
----
-
-## Additional Credential Log
-
-| Program | Provider / issuer | Credential type verified? | Status | Cost | Date completed | Evidence URL |
-|---|---|---|---|---|---|---|
-| WQT Data Science Lab | Verify | [ ] | Not started | Verify | — | — |
-| Google DeepMind AI Foundations | Verify exact title | [ ] | Not started | Verify | — | — |
-| GCI World 2026 — Data Science and AI | Verify organizer | [ ] | Not started | Verify | — | — |
-| Linux Essentials | Cisco Networking Academy | [ ] | Not started | Verify | — | — |
-
-
-## Decision Rules
-
-- [ ] Prioritize credentials that validate a real, relevant skill.
-- [ ] Never assume a free learning subscription includes a free exam.
-- [ ] Verify voucher coverage and expiry before investing study time.
-- [ ] Avoid paying for multiple introductory certificates that prove the same competency.
-- [ ] Pair each major credential with a practical project.
-- [ ] Keep credential URLs and evidence links current.
+1. A free course does not mean a free exam; verify the voucher first.
+2. Don't pay for several intro certs that prove the same skill.
+3. Every major credential gets a project.
+4. Update this file whenever a credential, voucher or expiry changes.

@@ -26,28 +26,34 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <h3>WQU Data Science Lab</h3>
-      <a href="https://www.credly.com/badges/2a99f595-8dc5-420e-9983-6cea996d6c1f"><img src="https://images.credly.com/images/5c9ac371-96a8-46a8-a48f-aaa4230cd360/linkedin_thumb_blob" width="130" alt="Data Science Application badge, WorldQuant University"/></a><br/><br/>
-      <img src="https://img.shields.io/badge/WorldQuant%20University-Completed-2ea44f?style=for-the-badge" alt="WQU completed"/><br/><br/>
-      <a href="https://www.credly.com/badges/2a99f595-8dc5-420e-9983-6cea996d6c1f"><img src="https://img.shields.io/badge/Credly-Verify%20badge-FF6B00?style=flat-square&logo=credly&logoColor=white" alt="Verify on Credly"/></a><br/>
-      <a href="https://github.com/threed2y/Courses/tree/main/DS-WQT"><img src="https://img.shields.io/badge/Project-DS--WQT-181717?style=flat-square&logo=github" alt="Project repo"/></a><br/>
-      <sub>Badge: Data Science Application · Completed 17 Nov 2026</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>Google DeepMind AI Research Foundations</h3>
-      <img src="https://img.shields.io/badge/Google%20Skills-Completed-2ea44f?style=for-the-badge" alt="DeepMind completed"/><br/><br/>
-      <a href="https://www.skills.google/public_profiles/437b7f71-03c6-46a2-970a-edff307092df/badges/29476109"><img src="https://img.shields.io/badge/Google%20Skills-Verify%20badge-4285F4?style=flat-square&logo=google&logoColor=white" alt="Verify on Google Skills"/></a><br/>
-      <a href="https://github.com/threed2y/Courses/tree/main/AI-FOUNDATIONS"><img src="https://img.shields.io/badge/Project-AI--FOUNDATIONS-181717?style=flat-square&logo=github" alt="Project repo"/></a><br/>
-      <sub>Build a Small Language Model</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>DataCamp Data Engineer</h3>
-      <img src="https://img.shields.io/badge/DataCamp-Certified-2ea44f?style=for-the-badge" alt="DataCamp certified"/><br/><br/>
-      <a href="https://www.datacamp.com/certificate/DE0017963760158"><img src="https://img.shields.io/badge/DataCamp-Verify%20certificate-03EF62?style=flat-square&logo=datacamp&logoColor=black" alt="Verify on DataCamp"/></a><br/>
-      <a href="https://github.com/threed2y/Courses/"><img src="https://img.shields.io/badge/Project-Courses-181717?style=flat-square&logo=github" alt="Project repo"/></a><br/>
-      <sub>Valid for 2 years · Cost $0</sub>
-    </td>
+    <td align="center" valign="middle" width="33%"><h3>WQU Data Science Lab</h3></td>
+    <td align="center" valign="middle" width="33%"><h3>Google DeepMind AI Research Foundations</h3></td>
+    <td align="center" valign="middle" width="33%"><h3>DataCamp Data Engineer</h3></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" height="150"><a href="https://www.credly.com/badges/2a99f595-8dc5-420e-9983-6cea996d6c1f"><img src="https://images.credly.com/images/5c9ac371-96a8-46a8-a48f-aaa4230cd360/linkedin_thumb_blob" height="130" alt="Data Science Application badge, WorldQuant University"/></a></td>
+    <td align="center" valign="middle" height="150"><a href="https://www.skills.google/public_profiles/437b7f71-03c6-46a2-970a-edff307092df/badges/29476109"><img src="https://cdn.qwiklabs.com/Rz%2FtBrhaclWqYfiYLRSadRXMl7hKiPWc7rp4lnkL7hc%3D" height="130" alt="Google DeepMind: Train A Small Language Model badge"/></a></td>
+    <td align="center" valign="middle" height="150"><a href="https://www.datacamp.com/certificate/DE0017963760158"><img src="https://img.shields.io/badge/DataCamp-Data%20Engineer-03EF62?style=for-the-badge&logo=datacamp&logoColor=black" alt="DataCamp Data Engineer certificate"/></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle"><img src="https://img.shields.io/badge/WorldQuant%20University-Completed-2ea44f?style=for-the-badge" alt="WQU completed"/></td>
+    <td align="center" valign="middle"><img src="https://img.shields.io/badge/Google%20Skills-Completed-2ea44f?style=for-the-badge" alt="DeepMind completed"/></td>
+    <td align="center" valign="middle"><img src="https://img.shields.io/badge/DataCamp-Certified-2ea44f?style=for-the-badge" alt="DataCamp certified"/></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle"><a href="https://www.credly.com/badges/2a99f595-8dc5-420e-9983-6cea996d6c1f"><img src="https://img.shields.io/badge/Credly-Verify%20badge-FF6B00?style=flat-square&logo=credly&logoColor=white" alt="Verify on Credly"/></a></td>
+    <td align="center" valign="middle"><a href="https://www.skills.google/public_profiles/437b7f71-03c6-46a2-970a-edff307092df/badges/29476109"><img src="https://img.shields.io/badge/Google%20Skills-Verify%20badge-4285F4?style=flat-square&logo=google&logoColor=white" alt="Verify on Google Skills"/></a></td>
+    <td align="center" valign="middle"><a href="https://www.datacamp.com/certificate/DE0017963760158"><img src="https://img.shields.io/badge/DataCamp-Verify%20certificate-03EF62?style=flat-square&logo=datacamp&logoColor=black" alt="Verify on DataCamp"/></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle"><a href="https://github.com/threed2y/Courses/tree/main/DS-WQT"><img src="https://img.shields.io/badge/Project-DS--WQT-181717?style=flat-square&logo=github" alt="Project repo"/></a></td>
+    <td align="center" valign="middle"><a href="https://github.com/threed2y/Courses/tree/main/AI-FOUNDATIONS"><img src="https://img.shields.io/badge/Project-AI--FOUNDATIONS-181717?style=flat-square&logo=github" alt="Project repo"/></a></td>
+    <td align="center" valign="middle"><a href="https://github.com/threed2y/Courses/"><img src="https://img.shields.io/badge/Project-Courses-181717?style=flat-square&logo=github" alt="Project repo"/></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><sub>Badge: Data Science Application<br/>Completed 17 Nov 2026</sub></td>
+    <td align="center" valign="top"><sub>Badge: Train A Small Language Model</sub></td>
+    <td align="center" valign="top"><sub>Valid for 2 years · Cost $0</sub></td>
   </tr>
 </table>
 
@@ -125,7 +131,7 @@ The official name is **AI Research Foundations** (not "AI Foundations"). Free on
 - [ ] Publish a small language-model project with limitations noted.
 
 Links: [Google Skills collection](https://www.skills.google/collections/deepmind)
-Evidence: exact title Build A Small Language Model · [badge](https://www.skills.google/public_profiles/437b7f71-03c6-46a2-970a-edff307092df/badges/29476109) · [repo](https://github.com/threed2y/Courses/tree/main/AI-FOUNDATIONS)
+Evidence: badge title Google DeepMind: Train A Small Language Model · [badge](https://www.skills.google/public_profiles/437b7f71-03c6-46a2-970a-edff307092df/badges/29476109) · [repo](https://github.com/threed2y/Courses/tree/main/AI-FOUNDATIONS)
 
 ---
 
